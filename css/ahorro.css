@@ -1,0 +1,416 @@
+/* ESTILOS GENERALES */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #172b4d;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* ENCABEZADO */
+header {
+    background: #102847;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h1 {
+    font-size: 29px;
+    
+}
+.logo h1 {
+    margin: 0;
+}
+
+.logo-icono {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%) contrast(100%);
+}
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 25px;
+}
+
+nav {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-weight: bold;    
+    transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.activo {
+    color: #ffb454;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(120deg, #102847, #205c89);
+    color: white;
+    padding: 65px 0;
+    text-align: center;
+}
+
+.etiqueta {
+    color: #ffb454;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin: 15px 0;
+    animation: aparecer 0.8s ease;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+/* SIMULADOR CON GRID */
+.simulador {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin: 50px 0;
+}
+
+.formulario,
+.resultados {
+    background: white;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.formulario h2,
+.resultados h2 {
+    margin-top: 0;
+}
+
+.formulario form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input {
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: 2px solid #2c81b8;
+}
+
+button {
+    margin-top: 12px;
+    padding: 14px;
+    background: #e88732;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background: #c86c1d;
+    transform: translateY(-3px);
+}
+
+.boton-limpiar {
+    background: #64748b;
+    margin-top: 0;
+}
+
+.boton-limpiar:hover {
+    background: #475569;
+}
+
+/* RESULTADOS */
+.descripcion {
+    color: #64748b;
+}
+
+.resultado-principal {
+    background: #102847;
+    color: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin: 25px 0;
+}
+
+.resultado-principal h3 {
+    font-size: 35px;
+    margin: 15px 0 0;
+    color: #ffb454;
+}
+
+.datos-resultados {
+    display: grid;
+    gap: 15px;
+}
+
+.dato {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 15px;
+    background: #f1f5f9;
+    border-radius: 8px;
+}
+
+.aviso {
+    font-size: 13px;
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* TARJETAS */
+.informacion {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.tarjeta span {
+    color: #e88732;
+    font-weight: bold;
+    font-size: 25px;
+}
+
+/* ANIMACIÓN CSS */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #041b2c;
+    color: white;
+}
+
+.footer-contenido {
+    padding: 55px 8%;
+
+    display: grid;
+    grid-template-columns:
+        2fr 1fr 1fr 1fr;
+
+    gap: 50px;
+}
+
+.footer-marca h2 {
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.footer-marca p {
+    color: #a9beca;
+    line-height: 1.7;
+}
+
+.footer-enlaces h3 {
+    margin-bottom: 17px;
+}
+
+.footer-enlaces a {
+    display: block;
+    color: #a9beca;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer-enlaces a:hover {
+    color: #5eead4;
+}
+
+.footer-final {
+    border-top:
+        1px solid #254458;
+
+    text-align: center;
+
+    padding: 20px;
+
+    color: #98abb6;
+    font-size: 13px;
+}
+
+/* DISEÑO RESPONSIVE */
+@media (max-width: 800px) {
+    .simulador {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .encabezado {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+}
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+
+        margin: 7px;
+    }
+
+    .contacto-hero h2 {
+        font-size: 34px;
+    }
+
+    .fila-formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .radio-grupo {
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+    .formulario-contenedor {
+        padding: 25px;
+    }
+
+}
+@media (max-width: 600px) {
+
+    .hero-texto h2 {
+        font-size: 34px;
+    }
+
+    .boton-secundario {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .destacada-texto,
+    .destacada-imagen {
+        padding: 40px 25px;
+    }
+
+    .footer-contenido {
+        grid-template-columns: 1fr;
+    }
+.imagen-hero {
+    width: 100%;
+    max-width: 520px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+.imagen-hero:hover {
+    transform: scale(1.03);
+}
+
+.imagen-destacada {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+    transition: 0.3s;
+}
+
+.imagen-destacada:hover {
+    transform: scale(1.02);
+}
+}

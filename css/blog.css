@@ -1,0 +1,704 @@
+/* =========================================
+   CONFIGURACIÓN GENERAL
+   ========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f6f8fb;
+    color: #333333;
+}
+
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+header {
+    background-color: #14213d;
+    color: white;
+
+    padding: 22px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo h1 {
+    font-size: 29px;
+    
+}
+.logo h1 {
+    margin: 0;
+}
+
+.logo-icono {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    filter: invert(100%) sepia(0%) saturate(0%) hue-rotate(0deg) brightness(100%) contrast(100%);
+}
+
+.logo p {
+    margin-top: 3px;
+    font-size: 13px;
+    color: #b9d6e7;
+}
+    
+nav a {
+    color: white;
+
+    text-decoration: none;
+
+    margin-left: 18px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fca311;
+}
+nav a.activo {
+    color: #ffb454;
+}
+
+/* =========================================
+   HERO
+   ========================================= */
+
+.blog-hero {
+    background:
+        linear-gradient(
+            120deg,
+            #14213d,
+            #1d3557
+        );
+
+    color: white;
+
+    padding: 80px 8%;
+
+    text-align: center;
+}
+
+.blog-hero-contenido {
+    max-width: 800px;
+
+    margin: auto;
+}
+
+.blog-etiqueta {
+    color: #fca311;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.blog-hero h2 {
+    font-size: 44px;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+.blog-hero-contenido > p {
+    color: #dbe4ee;
+
+    line-height: 1.7;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   BOTÓN HERO
+   ========================================= */
+
+.boton-blog {
+    display: inline-block;
+
+    background-color: #fca311;
+
+    color: #14213d;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    padding: 14px 25px;
+
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+.boton-blog:hover {
+    background-color: #ffb52e;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   TÍTULO DEL BLOG
+   ========================================= */
+
+.titulo-blog {
+    text-align: center;
+
+    padding: 60px 20px 30px;
+}
+
+.titulo-blog > p {
+    color: #e29500;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+}
+
+.titulo-blog h2 {
+    color: #14213d;
+
+    font-size: 34px;
+
+    margin-bottom: 10px;
+}
+
+.titulo-blog span {
+    color: #6b7280;
+}
+
+
+/* =========================================
+   DISTRIBUCIÓN BLOG + ASIDE
+   ========================================= */
+
+.blog-layout {
+    width: 86%;
+
+    max-width: 1200px;
+
+    margin: 20px auto 70px;
+
+    display: grid;
+
+    grid-template-columns: 3fr 1fr;
+
+    gap: 35px;
+
+    align-items: start;
+}
+
+
+/* =========================================
+   CONTENIDO BLOG
+   ========================================= */
+
+.contenido-blog {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 30px;
+}
+
+
+/* =========================================
+   ARTÍCULOS
+   ========================================= */
+
+.articulo {
+    background-color: white;
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, 0.08);
+
+    display: grid;
+
+    grid-template-columns:
+        260px 1fr;
+
+    transition: 0.3s;
+}
+
+.articulo:hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 10px 28px
+        rgba(0, 0, 0, 0.12);
+}
+
+.articulo-imagen {
+    width: 100%;
+
+    height: 100%;
+
+    min-height: 250px;
+}
+
+.articulo-imagen img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+.articulo-contenido {
+    padding: 30px;
+}
+
+.categoria {
+    color: #e29500;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 10px;
+}
+
+.articulo h2 {
+    color: #14213d;
+
+    font-size: 25px;
+
+    margin-bottom: 15px;
+}
+
+.articulo p {
+    color: #5b6470;
+
+    line-height: 1.7;
+
+    margin-bottom: 12px;
+}
+
+
+/* =========================================
+   ENLACES DE ARTÍCULOS
+   ========================================= */
+
+.leer-mas {
+    display: inline-block;
+
+    color: #1d4ed8;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    margin-top: 5px;
+}
+
+.leer-mas:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   BARRA LATERAL
+   ========================================= */
+
+.lateral {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+.lateral-bloque {
+    background-color: white;
+
+    padding: 28px;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, 0.07);
+}
+
+.lateral-etiqueta {
+    color: #e29500;
+
+    font-size: 11px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 5px;
+}
+
+.lateral h3 {
+    color: #14213d;
+
+    font-size: 23px;
+
+    margin-bottom: 20px;
+}
+
+.lateral-bloque a {
+    display: block;
+
+    color: #4b5563;
+
+    text-decoration: none;
+
+    padding: 13px 5px;
+
+    border-bottom:
+        1px solid #e5e7eb;
+
+    transition: 0.3s;
+}
+
+.lateral-bloque a:last-child {
+    border-bottom: none;
+}
+
+.lateral-bloque a span {
+    margin-right: 8px;
+}
+
+.lateral-bloque a:hover {
+    color: #e29500;
+
+    padding-left: 10px;
+}
+
+.logo-cons{
+    width: 15px;
+    height: auto;
+}
+
+
+/* =========================================
+   CONSEJO LATERAL
+   ========================================= */
+
+.lateral-consejo {
+    background-color: #14213d;
+
+    color: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+.consejo-icono {
+    width: 55px;
+    height: 55px;
+
+    margin: 0 auto 15px;
+
+    background-color: #fca311;
+
+    color: #14213d;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.lateral-consejo h3 {
+    color: white;
+
+    margin-bottom: 12px;
+}
+
+.lateral-consejo p {
+    color: #dbe4ee;
+
+    line-height: 1.7;
+
+    font-size: 14px;
+}
+
+
+
+/* =========================================
+   CTA
+   ========================================= */
+
+.blog-cta {
+    margin: 0 7% 70px;
+
+    padding: 40px 6%;
+
+    background:
+        linear-gradient(
+            120deg,
+            #14213d,
+            #1d3557
+        );
+
+    color: white;
+
+    border-radius: 14px;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 30px;
+}
+
+.cta-etiqueta {
+    color: #fca311;
+
+    font-size: 11px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 7px;
+}
+
+.blog-cta h2 {
+    font-size: 30px;
+
+    margin-bottom: 8px;
+}
+
+.blog-cta p {
+    color: #dbe4ee;
+
+    line-height: 1.6;
+}
+
+.blog-cta a {
+    background-color: #fca311;
+
+    color: #14213d;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    padding: 14px 24px;
+
+    border-radius: 6px;
+
+    min-width: 130px;
+
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.blog-cta a:hover {
+    background-color: #ffb52e;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   FOOTER
+   ========================================= */
+
+footer {
+    background-color: #041b2c;
+    color: white;
+}
+
+.footer-contenido {
+    padding: 55px 8%;
+
+    display: grid;
+    grid-template-columns:
+        2fr 1fr 1fr 1fr;
+
+    gap: 50px;
+}
+
+.footer-marca h2 {
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.footer-marca p {
+    color: #a9beca;
+    line-height: 1.7;
+}
+
+.footer-enlaces h3 {
+    margin-bottom: 17px;
+}
+
+.footer-enlaces a {
+    display: block;
+    color: #a9beca;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer-enlaces a:hover {
+    color: #5eead4;
+}
+
+.footer-final {
+    border-top:
+        1px solid #254458;
+
+    text-align: center;
+
+    padding: 20px;
+
+    color: #98abb6;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media (max-width: 950px) {
+
+    .blog-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .lateral {
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 750px) {
+
+    header {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+
+        margin: 7px;
+    }
+
+    .blog-hero h2 {
+        font-size: 34px;
+    }
+
+    .articulo {
+        grid-template-columns: 1fr;
+    }
+
+    .articulo-imagen {
+        height: 230px;
+    }
+
+    .lateral {
+        display: flex;
+    }
+
+    .blog-cta {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+}
+@media (max-width: 600px) {
+
+    .hero-texto h2 {
+        font-size: 34px;
+    }
+
+    .boton-secundario {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .destacada-texto,
+    .destacada-imagen {
+        padding: 40px 25px;
+    }
+
+    .footer-contenido {
+        grid-template-columns: 1fr;
+    }
+.imagen-hero {
+    width: 100%;
+    max-width: 520px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+.imagen-hero:hover {
+    transform: scale(1.03);
+}
+
+.imagen-destacada {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+    transition: 0.3s;
+}
+
+.imagen-destacada:hover {
+    transform: scale(1.02);
+}
+}

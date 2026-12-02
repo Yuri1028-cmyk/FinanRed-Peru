@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Calcula tu cuota mensual, intereses y cronograma de pagos de un préstamo.">
+    <meta name="keywords" content="finanzas, bancos, Perú, FinanRed">
+    <meta name="author" content="FinanRed">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Préstamos | FinanRed Perú</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+<header>
+    <div class="logo">
+        <img src="imagenes/bancos2.svg" alt="Logo de FinanRed" class="logo-icono">
+        <h1>FinanRed Perú</h1>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="bancos.html">Bancos</a>
+        <a href="cambio.html">Cambio</a>
+        <a href="empenos.html">Empeños</a>
+        <a href="tarjetas.html">Tarjetas</a>
+        <a href="prestamos.html" class="activo">Préstamos</a>
+        <a href="seguros.html">Seguros</a>
+        <a href="ahorro.html">Simulador</a>
+        <div class="mas">
+            <button type="button" aria-haspopup="true">Más ▾</button>
+            <div class="mas-lista">
+                <a href="sucursales.html">Sucursales</a>
+                <a href="blog.html">Blog</a>
+                <a href="educacion.html">Educación</a>
+                <a href="preguntas.html">Preguntas</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<section class="hero-pagina">
+    <div class="interior">
+        <div>
+            <span class="etiqueta">PRÉSTAMOS</span>
+            <h2>Calcula tu cuota antes de endeudarte</h2>
+            <p>Simula un préstamo, revisa el cronograma de pagos y comprueba si la cuota cabe en tu presupuesto.</p>
+        </div>
+        <img src="imagenes/Grafo6.jpg" alt="Planificación de un préstamo">
+    </div>
+</section>
+
+<main class="contenedor">
+    <div class="panel">
+        <h2>Datos del préstamo</h2>
+        <form id="formPrestamo">
+            <div class="campos">
+                <div class="campo">
+                    <label for="tipoPrestamo">Tipo de préstamo</label>
+                    <select id="tipoPrestamo">
+                        <option value="personal">Personal</option>
+                        <option value="vehicular">Vehicular</option>
+                        <option value="estudios">Estudios</option>
+                        <option value="hipotecario">Hipotecario</option>
+                    </select>
+                </div>
+                <div class="campo">
+                    <label for="monto">Monto (S/)</label>
+                    <input type="number" id="monto" min="500" step="100" value="10000">
+                </div>
+                <div class="campo">
+                    <label for="plazo">Plazo (meses)</label>
+                    <input type="number" id="plazo" min="3" max="360" value="24">
+                </div>
+                <div class="campo">
+                    <label for="tea">Tasa efectiva anual (%)</label>
+                    <input type="number" id="tea" min="1" max="100" step="0.1" value="22">
+                </div>
+            </div>
+            <label class="marcar"><input type="checkbox" id="seguro"> Incluir seguro de desgravamen (0.05% mensual sobre el saldo)</label>
+            <div class="acciones">
+                <button class="boton" type="submit">Calcular cuota</button>
+                <button class="boton sec" type="button" id="btnCapacidad">Evaluar mi capacidad de pago</button>
+                <button class="boton sec" type="button" id="btnLimpiar">Restablecer</button>
+            </div>
+        </form>
+
+        <div class="resultados">
+            <div class="dato principal"><span>Cuota mensual</span><strong id="rCuota">S/ 0.00</strong></div>
+            <div class="dato"><span>Total a pagar</span><strong id="rTotal">S/ 0.00</strong></div>
+            <div class="dato"><span>Intereses y seguro</span><strong id="rInteres">S/ 0.00</strong></div>
+            <div class="dato"><span>Costo sobre el monto</span><strong id="rCosto">0%</strong></div>
+        </div>
+        <p class="aviso">Simulación referencial con cuotas fijas (método francés). La cuota final depende de la evaluación de la entidad financiera.</p>
+    </div>
+</main>
+
+<section class="contenedor sin-padding-superior">
+    <div class="titulo-seccion">
+        <span class="subtitulo">CRONOGRAMA</span>
+        <h2>Así se paga tu préstamo</h2>
+        <p>Se muestran los primeros 12 meses. Observa cómo al inicio pagas más intereses y luego más capital.</p>
+    </div>
+    <div class="tabla-wrap">
+        <table>
+            <caption>Cronograma de pagos</caption>
+            <thead>
+                <tr><th>N.º</th><th class="num">Cuota</th><th class="num">Interés</th><th class="num">Capital</th><th class="num">Saldo</th></tr>
+            </thead>
+            <tbody id="cronograma"></tbody>
+        </table>
+    </div>
+</section>
+
+<section class="cta">
+    <div>
+        <h2>Pide siempre la hoja resumen</h2>
+        <p>Compara la TCEA, no solo la tasa. Incluye comisiones y seguros.</p>
+    </div>
+    <a href="educacion.html" class="boton">Aprender más</a>
+</section>
+<footer>
+    <div class="footer-contenido">
+        <div class="footer-marca">
+            <h2>FinanRed</h2>
+            <p>Portal informativo de servicios financieros.</p>
+        </div>
+        <div class="footer-enlaces">
+            <h3>Servicios</h3>
+            <a href="bancos.html">Bancos</a>
+            <a href="cambio.html">Casas de Cambio</a>
+            <a href="empenos.html">Casas de Empeño</a>
+            <a href="tarjetas.html">Tarjetas</a>
+            <a href="prestamos.html">Préstamos</a>
+            <a href="seguros.html">Seguros</a>
+            <a href="ahorro.html">Simulador</a>
+        </div>
+        <div class="footer-enlaces">
+            <h3>Información</h3>
+            <a href="blog.html">Blog</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="educacion.html">Aprende</a>
+            <a href="preguntas.html">Preguntas</a>
+            <a href="sucursales.html">Sucursales</a>
+            <a href="nosotros.html">Nosotros</a>
+        </div>
+        <div class="footer-enlaces">
+            <h3>Redes Sociales</h3>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+        </div>
+    </div>
+    <div class="footer-final">
+        <p>&copy; 2026 FinanRed Perú - Todos los derechos reservados</p>
+    </div>
+</footer>
+    <script src="js/menu.js"></script>
+    <script src="js/prestamos.js"></script>
+</body>
+</html>

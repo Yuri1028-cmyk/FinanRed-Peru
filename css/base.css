@@ -1,0 +1,764 @@
+/* ESTILOS BASE PARA LAS PÁGINAS NUEVAS - FinanRed Perú */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f8fb;
+  color: #243447;
+  line-height: 1.5;
+}
+a {
+  color: inherit;
+}
+:focus-visible {
+  outline: 3px solid #14b8a6;
+  outline-offset: 2px;
+}
+
+header {
+  background: #062a45;
+  color: #fff;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo h1 {
+  font-size: 29px;
+  margin: 0;
+}
+.logo-icono {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+  filter: invert(100%);
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  margin-left: 18px;
+  transition: 0.3s;
+}
+nav a:hover {
+  color: #48c9b0;
+}
+nav a.activo {
+  color: #ffb454;
+}
+
+.hero-pagina {
+  background: linear-gradient(120deg, #062a45, #075985);
+  color: #fff;
+  padding: 70px 7%;
+}
+.hero-pagina .interior {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+.etiqueta {
+  color: #5eead4;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+  display: block;
+}
+.hero-pagina h2 {
+  font-size: 46px;
+  line-height: 1.12;
+  margin-bottom: 18px;
+}
+.hero-pagina p {
+  color: #dceaf3;
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 560px;
+}
+.hero-pagina img {
+  width: 100%;
+  max-width: 460px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  justify-self: end;
+  transition: 0.3s;
+}
+.hero-pagina img:hover {
+  transform: scale(1.03);
+}
+.hero-datos {
+  display: flex;
+  gap: 30px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+.hero-datos strong {
+  display: block;
+  font-size: 30px;
+  color: #ffb454;
+}
+.hero-datos span {
+  font-size: 13px;
+  color: #b9d6e7;
+}
+
+.contenedor {
+  max-width: 1150px;
+  margin: auto;
+  padding: 70px 5%;
+}
+.titulo-seccion {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 40px;
+}
+.subtitulo {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #0e8177;
+  margin-bottom: 10px;
+  display: block;
+}
+.titulo-seccion h2,
+.panel h2 {
+  color: #062a45;
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+.titulo-seccion p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.boton {
+  display: inline-block;
+  border: 0;
+  cursor: pointer;
+  text-decoration: none;
+  font: inherit;
+  font-weight: bold;
+  padding: 13px 24px;
+  border-radius: 7px;
+  background: #14b8a6;
+  color: #fff;
+  transition: 0.3s;
+}
+.boton:hover {
+  background: #0d9488;
+  transform: translateY(-2px);
+}
+.boton.sec {
+  background: transparent;
+  color: #062a45;
+  border: 1.5px solid #062a45;
+}
+.boton.sec:hover {
+  background: #062a45;
+  color: #fff;
+}
+.boton.mini {
+  padding: 8px 14px;
+  font-size: 14px;
+}
+
+.panel {
+  background: #fff;
+  border-radius: 14px;
+  padding: 34px;
+  box-shadow: 0 8px 28px rgba(15, 45, 65, 0.08);
+}
+.rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 26px;
+}
+.tarjeta {
+  background: #fff;
+  border-radius: 14px;
+  padding: 30px;
+  box-shadow: 0 8px 28px rgba(15, 45, 65, 0.08);
+  border-top: 4px solid #14b8a6;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+.tarjeta:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(15, 45, 65, 0.14);
+}
+.tarjeta .icono {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  background: #e8f7f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+.tarjeta .icono img {
+  width: 38px;
+  height: 38px;
+}
+.tarjeta h3 {
+  color: #062a45;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+.tarjeta p {
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  flex: 1;
+}
+.insignia {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  background: #e8f7f5;
+  color: #0e8177;
+}
+.insignia.azul {
+  background: #e0efff;
+  color: #1d4ed8;
+}
+.insignia.ambar {
+  background: #fff1d6;
+  color: #b45309;
+}
+.insignia.rojo {
+  background: #fde4e4;
+  color: #b91c1c;
+}
+
+/* Formularios */
+.campos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+.campo label,
+label.etq {
+  display: block;
+  font-weight: bold;
+  color: #062a45;
+  margin-bottom: 7px;
+  font-size: 14px;
+}
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #cbd8e2;
+  border-radius: 8px;
+  font: inherit;
+  background: #fff;
+  color: #243447;
+  transition: 0.3s;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #14b8a6;
+  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.2);
+  outline: 0;
+}
+.marcar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  color: #062a45;
+}
+.marcar input {
+  width: 20px;
+  height: 20px;
+}
+.acciones {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+/* Resultados */
+.resultados {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+  margin: 28px 0;
+}
+.dato {
+  background: #eef8f8;
+  border-radius: 12px;
+  padding: 20px;
+}
+.dato span {
+  display: block;
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+.dato strong {
+  font-size: 26px;
+  color: #062a45;
+}
+.dato.principal {
+  background: #062a45;
+}
+.dato.principal span {
+  color: #b9d6e7;
+}
+.dato.principal strong {
+  color: #5eead4;
+}
+.aviso {
+  font-size: 13px;
+  color: #64748b;
+  border-left: 4px solid #ffb454;
+  background: #fff8ec;
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Tablas */
+.tabla-wrap {
+  overflow-x: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(15, 45, 65, 0.08);
+  background: #fff;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 640px;
+}
+caption {
+  caption-side: top;
+  text-align: left;
+  padding: 18px 20px;
+  font-weight: bold;
+  color: #062a45;
+  font-size: 18px;
+}
+th {
+  background: #062a45;
+  color: #fff;
+  text-align: left;
+  padding: 14px 16px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+td {
+  padding: 14px 16px;
+  border-bottom: 1px solid #e5edf3;
+  font-size: 15px;
+}
+tbody tr:nth-child(even) {
+  background: #f6fafc;
+}
+tbody tr:hover {
+  background: #e8f7f5;
+}
+tfoot td {
+  background: #f0f5f9;
+  color: #64748b;
+  font-size: 13px;
+}
+td.num,
+th.num {
+  text-align: right;
+}
+
+/* Pie de página */
+.cta {
+  background: linear-gradient(120deg, #0e8177, #0f9f94);
+  color: #fff;
+  padding: 60px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+.cta h2 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+.cta p {
+  line-height: 1.7;
+}
+.cta .boton {
+  background: #fff;
+  color: #062a45;
+  white-space: nowrap;
+}
+.cta .boton:hover {
+  background: #5eead4;
+}
+footer {
+  background: #041b2c;
+  color: #fff;
+}
+.footer-contenido {
+  padding: 55px 8%;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 50px;
+}
+.footer-marca h2 {
+  font-size: 29px;
+  margin-bottom: 12px;
+}
+.footer-marca p {
+  color: #a9beca;
+  line-height: 1.7;
+}
+.footer-enlaces h3 {
+  margin-bottom: 17px;
+}
+.footer-enlaces a {
+  display: block;
+  color: #a9beca;
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+.footer-enlaces a:hover {
+  color: #5eead4;
+}
+.footer-final {
+  border-top: 1px solid #254458;
+  text-align: center;
+  padding: 20px;
+  color: #98abb6;
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .hero-pagina {
+    padding: 50px 6%;
+  }
+  .hero-pagina .interior {
+    grid-template-columns: 1fr;
+  }
+  .hero-pagina h2 {
+    font-size: 36px;
+  }
+  .hero-pagina img {
+    justify-self: start;
+  }
+  .cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer-contenido {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .footer-contenido {
+    grid-template-columns: 1fr;
+  }
+  .panel {
+    padding: 22px;
+  }
+  .logo h1 {
+    font-size: 24px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+/* Marquesina de horarios */
+.marquesina-horario {
+  background: #0e8177;
+  color: #fff;
+  padding: 10px;
+  font-weight: bold;
+  display: block;
+}
+
+/* Distribución de sucursales */
+.zona-sucursales {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 28px;
+  margin-top: 30px;
+  align-items: start;
+}
+
+@media (max-width: 899px) {
+  .zona-sucursales {
+    grid-template-columns: 1fr;
+  }
+}
+.panel-mapa {
+  padding: 14px;
+}
+
+.mapa-sucursales {
+  border: 0;
+  border-radius: 10px;
+}
+
+.aviso-mapa {
+  margin-top: 12px;
+}
+/* Clases reutilizables */
+.tabla-tarjetas {
+  margin-top: 30px;
+}
+
+.sin-padding-superior {
+  padding-top: 0;
+}
+
+.detalle-fase {
+  margin-top: 26px;
+}
+/* Selección de agencias */
+.fila-agencia {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.fila-agencia:hover {
+  background-color: #e8f8f5;
+}
+
+.fila-agencia.seleccionada {
+  outline: 2px solid #14b8a6;
+  outline-offset: -2px;
+  background-color: #f0fdfa;
+}
+
+/* Estilos de las fases del proyecto - Nosotros */
+
+.fase-titulo {
+  color: #062a45;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.fase-descripcion {
+  color: #64748b;
+  line-height: 1.7;
+  margin-bottom: 10px;
+}
+
+.fase-lista {
+  margin-left: 20px;
+  line-height: 1.9;
+  color: #475569;
+}
+
+/* Estilos del cotizador de seguros */
+
+.insignia-seguro {
+  align-self: flex-start;
+  margin-bottom: 12px;
+}
+
+.campo-suma-seguro {
+  margin-top: 12px;
+}
+
+.resultado-seguro {
+  margin-top: 16px;
+  font-weight: bold;
+  color: #062a45;
+}
+
+/* CUARTA ENTREGA - ADMINISTRACIÓN DE TARJETAS */
+
+#administracionTarjetas {
+  margin-top: 30px;
+  margin-bottom: 40px;
+}
+
+#administracionTarjetas h2 {
+  color: #062a45;
+  margin-bottom: 10px;
+}
+
+.form-gestion {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  border: 1px solid #dce5ed;
+  box-shadow: 0 4px 15px rgba(6, 42, 69, 0.08);
+  margin: 20px 0;
+}
+
+.gestion-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+#administracionTarjetas .campo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#administracionTarjetas label {
+  font-weight: bold;
+  color: #062a45;
+}
+
+#administracionTarjetas input,
+#administracionTarjetas select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccd8e2;
+  border-radius: 8px;
+  background: #ffffff;
+  font-size: 15px;
+  color: #243447;
+}
+
+#administracionTarjetas input:focus,
+#administracionTarjetas select:focus {
+  outline: 2px solid #14b8a6;
+  border-color: #14b8a6;
+}
+
+.gestion-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+#administracionTarjetas button {
+  cursor: pointer;
+  transition:
+    background 0.3s,
+    transform 0.3s;
+}
+
+#administracionTarjetas button:hover {
+  transform: translateY(-2px);
+}
+
+#administracionTarjetas button[type="reset"] {
+  background: #64748b;
+  color: white;
+}
+
+.gestion-resumen {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.gestion-resumen p {
+  background: #062a45;
+  color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.gestion-resumen strong {
+  display: block;
+  font-size: 26px;
+  color: #5eead4;
+  margin-top: 8px;
+}
+
+#administracionTarjetas .tabla-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+#administracionTarjetas table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+}
+
+#administracionTarjetas th {
+  background: #062a45;
+  color: #ffffff;
+  padding: 14px;
+}
+
+#administracionTarjetas td {
+  padding: 12px;
+  border-bottom: 1px solid #dce5ed;
+}
+
+#administracionTarjetas tbody tr:nth-child(even) {
+  background: #edf5f8;
+}
+
+#administracionTarjetas tbody tr:hover {
+  background: #dff5f1;
+}
+
+#administracionTarjetas .gestion-editar {
+  background: #0369a1;
+  color: #ffffff;
+  margin: 3px;
+}
+
+#administracionTarjetas .gestion-eliminar {
+  background: #b91c1c;
+  color: #ffffff;
+  margin: 3px;
+}
+
+#gestionMensaje {
+  color: #047857;
+  font-weight: bold;
+  margin-top: 15px;
+  min-height: 24px;
+}
+
+/* DISEÑO RESPONSIVO */
+
+@media (max-width: 768px) {
+  .gestion-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gestion-resumen {
+    grid-template-columns: 1fr;
+  }
+
+  .form-gestion {
+    padding: 15px;
+  }
+
+  .gestion-acciones button {
+    flex: 1;
+  }
+}

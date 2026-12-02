@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Directorio de agencias financieras por ciudad con horarios y mapa.">
+    <meta name="keywords" content="finanzas, bancos, Perú, FinanRed">
+    <meta name="author" content="FinanRed">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sucursales | FinanRed Perú</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+<header>
+    <div class="logo">
+        <img src="imagenes/bancos2.svg" alt="Logo de FinanRed" class="logo-icono">
+        <h1>FinanRed Perú</h1>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="bancos.html">Bancos</a>
+        <a href="cambio.html">Cambio</a>
+        <a href="empenos.html">Empeños</a>
+        <a href="tarjetas.html">Tarjetas</a>
+        <a href="prestamos.html">Préstamos</a>
+        <a href="seguros.html">Seguros</a>
+        <a href="ahorro.html">Simulador</a>
+        <div class="mas">
+            <button type="button" aria-haspopup="true">Más ▾</button>
+            <div class="mas-lista">
+                <a href="sucursales.html" class="activo">Sucursales</a>
+                <a href="blog.html">Blog</a>
+                <a href="educacion.html">Educación</a>
+                <a href="preguntas.html">Preguntas</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<section class="hero-pagina">
+    <div class="interior">
+        <div>
+            <span class="etiqueta">SUCURSALES</span>
+            <h2>Encuentra una agencia cerca de ti</h2>
+            <p>Busca por ciudad, revisa horarios y mira si la agencia está abierta en este momento.</p>
+            <div class="hero-datos">
+                <strong id="totalAbiertas">--</strong>
+                <span>Horario referencial</span>
+            </div>
+        </div>
+        <img src="imagenes/Grafo4.jpg" alt="Banca móvil para ubicar agencias">
+    </div>
+</section>
+
+<marquee class="marquesina-horario" behavior="scroll" direction="left">
+    Consulta nuestras agencias y horarios referenciales.
+    La disponibilidad real debe confirmarse con cada entidad.
+</marquee>
+
+<main class="contenedor">
+    <div class="panel">
+        <div class="campos">
+            <div class="campo">
+                <label for="ciudad">Ciudad</label>
+                <select id="ciudad"></select>
+            </div>
+            <div class="campo">
+                <label for="texto">Buscar por distrito o dirección</label>
+                <input type="search" id="texto" placeholder="Ej. Yanahuara, Av. Ejército">
+            </div>
+        </div>
+    </div>
+    <div class="zona-sucursales" id="zonaSuc">
+        <div class="tabla-wrap">
+            <table>
+                <caption>Agencias <span class="insignia" id="cuenta">0</span></caption>
+                <thead><tr><th>Agencia</th><th>Dirección</th><th>Estado</th></tr></thead>
+                <tbody id="filas"></tbody>
+            </table>
+        </div>
+        <div class="panel panel-mapa">
+            <iframe id="mapa" title="Mapa de la ciudad seleccionada" width="100%" height="380"
+                    class="mapa-sucursales" loading="lazy"
+                    src="https://www.google.com/maps?q=Arequipa,Peru&output=embed"></iframe>
+            <p class="aviso aviso-mapa">El mapa necesita conexión a internet.</p>
+        </div>
+    </div>
+</main>
+
+<section class="cta">
+    <div>
+        <h2>¿No encuentras tu ciudad?</h2>
+        <p>Escríbenos y te ayudamos a ubicar la agencia más cercana.</p>
+    </div>
+    <a href="contacto.html" class="boton">Contactarnos</a>
+</section>
+<footer>
+    <div class="footer-contenido">
+        <div class="footer-marca">
+            <h2>FinanRed</h2>
+            <p>Portal informativo de servicios financieros.</p>
+        </div>
+
+        <div class="footer-enlaces">
+            <h3>Servicios</h3>
+            <a href="bancos.html">Bancos</a>
+            <a href="cambio.html">Casas de Cambio</a>
+            <a href="empenos.html">Casas de Empeño</a>
+            <a href="tarjetas.html">Tarjetas</a>
+            <a href="prestamos.html">Préstamos</a>
+            <a href="seguros.html">Seguros</a>
+            <a href="ahorro.html">Simulador</a>
+        </div>
+        <div class="footer-enlaces">
+            <h3>Información</h3>
+            <a href="blog.html">Blog</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="educacion.html">Aprende</a>
+            <a href="preguntas.html">Preguntas</a>
+            <a href="sucursales.html">Sucursales</a>
+            <a href="nosotros.html">Nosotros</a>
+        </div>
+        <div class="footer-enlaces">
+            <h3>Redes Sociales</h3>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+        </div>
+    </div>
+    <div class="footer-final">
+        <p>&copy; 2026 FinanRed Perú - Todos los derechos reservados</p>
+    </div>
+</footer>
+    <script src="js/menu.js"></script>
+    <script src="js/sucursales.js"></script>
+</body>
+</html>

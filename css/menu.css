@@ -1,0 +1,43 @@
+/* MENÚ RESPONSIVO, DESPLEGABLE "MÁS" Y VENTANA FLOTANTE - FinanRed Perú */
+header{position:relative;z-index:50}
+nav{display:flex;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+nav a{padding:8px 0;white-space:nowrap}
+.menu-btn{display:none;background:transparent;border:1.5px solid rgba(255,255,255,.55);color:#fff;font-size:24px;line-height:1;width:46px;height:42px;border-radius:8px;cursor:pointer;transition:.3s}
+.menu-btn:hover{background:rgba(255,255,255,.14)}
+.mas{position:relative;margin-left:18px}
+.mas>button{background:transparent;border:0;color:#fff;font:inherit;font-weight:bold;cursor:pointer;padding:8px 0}
+.mas>button:hover,.mas.abierto>button{color:#48c9b0}
+.mas-lista{display:none;position:absolute;right:0;top:100%;min-width:190px;background:#fff;border-radius:10px;padding:8px;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+.mas.abierto .mas-lista{display:block;animation:bajar .25s ease}
+nav .mas-lista a{display:block;margin:0;padding:10px 14px;color:#062a45;border-radius:6px}
+nav .mas-lista a:hover,nav .mas-lista a.activo{background:#e8f7f5;color:#0e8177}
+@keyframes bajar{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+
+@media(max-width:1100px){
+ header{flex-direction:row;flex-wrap:wrap;text-align:left}
+ .menu-btn{display:block}
+ nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;margin-top:14px;border-top:1px solid rgba(255,255,255,.2)}
+ nav.abierto{display:flex;animation:bajar .3s ease}
+ nav a,nav a.activo{display:block;margin:0;padding:13px 4px;border-bottom:1px solid rgba(255,255,255,.12)}
+ .mas{margin:0}.mas>button{width:100%;text-align:left;padding:13px 4px}
+ .mas-lista{position:static;box-shadow:none;background:rgba(255,255,255,.08);margin-bottom:6px}
+ nav .mas-lista a{color:#fff;border-bottom:0}
+ nav .mas-lista a:hover,nav .mas-lista a.activo{background:rgba(255,255,255,.16);color:#ffb454}
+}
+
+/* Botón volver arriba */
+#subir{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border:0;border-radius:50%;background:#14b8a6;color:#fff;font-size:22px;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(12px);transition:.3s;z-index:40}
+#subir.visible{opacity:1;visibility:visible;transform:none}
+#subir:hover{background:#0d9488}
+
+/* Ventana flotante (modal) */
+.modal-fondo{position:fixed;inset:0;background:rgba(4,27,44,.7);display:none;align-items:center;justify-content:center;padding:20px;z-index:100}
+.modal-fondo.activo{display:flex;animation:aparecer .25s ease}
+.modal{background:#fff;color:#243447;width:100%;max-width:520px;max-height:90vh;overflow:auto;border-radius:16px;padding:32px;position:relative;box-shadow:0 25px 60px rgba(0,0,0,.4);animation:subirm .3s ease}
+.modal h3{color:#062a45;font-size:24px;margin-bottom:12px}
+.modal p{color:#64748b;line-height:1.7;margin-bottom:12px}
+.modal ul{margin:0 0 14px 20px;color:#475569;line-height:1.8}
+.modal-cerrar{position:absolute;top:12px;right:14px;width:36px;height:36px;border:0;border-radius:50%;background:#eef3f7;color:#062a45;font-size:20px;cursor:pointer}
+.modal-cerrar:hover{background:#d7e3ea}
+@keyframes aparecer{from{opacity:0}to{opacity:1}}
+@keyframes subirm{from{transform:translateY(24px) scale(.97)}to{transform:none}}

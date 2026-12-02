@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Compara tarjetas de crédito, débito y prepago según cuota anual, tasa y beneficios."
+    />
+    <meta name="keywords" content="finanzas, bancos, Perú, FinanRed" />
+    <meta name="author" content="FinanRed" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comparador de Tarjetas | FinanRed Perú</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/menu.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img
+          src="imagenes/bancos2.svg"
+          alt="Logo de FinanRed"
+          class="logo-icono"
+        />
+        <h1>FinanRed Perú</h1>
+      </div>
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="bancos.html">Bancos</a>
+        <a href="cambio.html">Cambio</a>
+        <a href="empenos.html">Empeños</a>
+        <a href="tarjetas.html" class="activo">Tarjetas</a>
+        <a href="prestamos.html">Préstamos</a>
+        <a href="seguros.html">Seguros</a>
+        <a href="ahorro.html">Simulador</a>
+        <div class="mas">
+          <button type="button" aria-haspopup="true">Más ▾</button>
+          <div class="mas-lista">
+            <a href="sucursales.html">Sucursales</a>
+            <a href="blog.html">Blog</a>
+            <a href="educacion.html">Educación</a>
+            <a href="preguntas.html">Preguntas</a>
+            <a href="nosotros.html">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero-pagina">
+      <div class="interior">
+        <div>
+          <span class="etiqueta">TARJETAS</span>
+          <h2>Compara tarjetas y elige la que va contigo</h2>
+          <p>
+            Revisa cuotas de manejo, tasas y beneficios de distintos tipos de
+            tarjeta antes de solicitarla.
+          </p>
+          <div class="hero-datos">
+            <div>
+              <strong id="totalTarjetas">0</strong
+              ><span>tarjetas comparadas</span>
+            </div>
+            <div>
+              <strong id="totalSinCuota">0</strong
+              ><span>sin cuota de manejo</span>
+            </div>
+          </div>
+        </div>
+        <img src="imagenes/Grafo2.jpg" alt="Tarjetas, ahorro y banca digital" />
+      </div>
+    </section>
+
+    <main class="contenedor">
+      <div class="titulo-seccion">
+        <span class="subtitulo">COMPARADOR</span>
+        <h2>Filtra según lo que necesitas</h2>
+        <p>
+          Los datos son referenciales. Confirma las condiciones vigentes en la
+          entidad financiera.
+        </p>
+      </div>
+
+      <form class="panel" id="filtros" aria-label="Filtros de tarjetas">
+        <div class="campos">
+          <div class="campo">
+            <label for="tipo">Tipo de tarjeta</label>
+            <select id="tipo">
+              <option value="todas">Todas</option>
+              <option value="Crédito">Crédito</option>
+              <option value="Débito">Débito</option>
+              <option value="Prepago">Prepago</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="orden">Ordenar por</label>
+            <select id="orden">
+              <option value="nombre">Nombre</option>
+              <option value="cuota">Menor cuota anual</option>
+              <option value="tasa">Menor tasa (TEA)</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="buscar">Buscar beneficio</label>
+            <input
+              type="search"
+              id="buscar"
+              placeholder="Ej. millas, combustible"
+            />
+          </div>
+        </div>
+        <label class="marcar"
+          ><input type="checkbox" id="soloGratis" /> Mostrar solo tarjetas sin
+          cuota anual</label
+        >
+      </form>
+
+      <div class="tabla-wrap tabla-tarjetas">
+        <table>
+          <caption>
+            Tarjetas disponibles
+            <span class="insignia" id="contador">0 resultados</span>
+          </caption>
+          <thead>
+            <tr>
+              <th>Tarjeta</th>
+              <th>Tipo</th>
+              <th class="num">Cuota anual</th>
+              <th class="num">TEA</th>
+              <th>Beneficio principal</th>
+              <th>Detalle</th>
+            </tr>
+          </thead>
+          <tbody id="cuerpoTabla"></tbody>
+          <tfoot>
+            <tr>
+              <td colspan="6">
+                TEA: tasa efectiva anual. Cuotas expresadas en soles (S/).
+                Información referencial.
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+    </main>
+
+    <section class="contenedor" id="administracionTarjetas">
+      <div class="titulo-seccion">
+        <span class="subtitulo">ADMINISTRACIÓN</span>
+        <h2>Gestión de tarjetas financieras</h2>
+        <p>Registra, consulta y administra tarjetas.</p>
+      </div>
+
+      <form id="formGestion" class="form-gestion">
+        <input type="hidden" id="gestionId" />
+
+        <div class="gestion-grid">
+          <div class="campo">
+            <label for="gestionNombre">Nombre de tarjeta</label>
+            <input type="text" id="gestionNombre" required />
+          </div>
+
+          <div class="campo">
+            <label for="gestionTipo">Tipo de tarjeta</label>
+            <select id="gestionTipo">
+              <option value="Crédito">Crédito</option>
+              <option value="Débito">Débito</option>
+              <option value="Prepago">Prepago</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="gestionCuota">Cuota anual (S/)</label>
+            <input
+              type="number"
+              id="gestionCuota"
+              min="0"
+              step="0.01"
+              required
+            />
+          </div>
+
+          <div class="campo">
+            <label for="gestionTea">TEA (%)</label>
+            <input type="number" id="gestionTea" min="0" step="0.01" required />
+          </div>
+
+          <div class="campo">
+            <label for="gestionBeneficio">Beneficio</label>
+            <input type="text" id="gestionBeneficio" required />
+          </div>
+
+          <div class="campo">
+            <label for="gestionDetalle">Descripción</label>
+            <input type="text" id="gestionDetalle" required />
+          </div>
+        </div>
+
+        <div class="gestion-acciones">
+          <button type="submit" id="gestionGuardar" class="boton">
+            Registrar tarjeta
+          </button>
+
+          <button type="reset" class="boton">Cancelar</button>
+        </div>
+      </form>
+
+      <div class="gestion-resumen">
+        <p>Total registradas: <strong id="gestionTotal">0</strong></p>
+        <p>Sin cuota anual: <strong id="gestionGratis">0</strong></p>
+        <p>Cuota promedio: <strong id="gestionPromedio">S/ 0</strong></p>
+      </div>
+
+      <div class="gestion-grid">
+        <div class="campo">
+          <label for="gestionBuscar">Buscar tarjeta</label>
+          <input type="search" id="gestionBuscar" placeholder="Nombre o tipo" />
+        </div>
+
+        <div class="campo">
+          <label for="gestionOrden">Ordenar por</label>
+          <select id="gestionOrden">
+            <option value="nombre">Nombre</option>
+            <option value="cuota">Menor cuota</option>
+            <option value="tea">Menor TEA</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="tabla-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Nombre</th>
+              <th>Tipo</th>
+              <th>Cuota anual</th>
+              <th>TEA</th>
+              <th>Costo mensual</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="gestionTabla"></tbody>
+        </table>
+      </div>
+
+      <p id="gestionMensaje" role="status"></p>
+    </section>
+
+    <section class="contenedor sin-padding-superior">
+      <div class="titulo-seccion">
+        <span class="subtitulo">ANTES DE ELEGIR</span>
+        <h2>Tres consejos para usar bien tu tarjeta</h2>
+      </div>
+      <div class="rejilla">
+        <article class="tarjeta">
+          <div class="icono">
+            <img src="imagenes/calendario.svg" alt="Calendario" />
+          </div>
+          <h3>Paga antes de la fecha</h3>
+          <p>
+            Pagar el total antes del vencimiento evita intereses moratorios y
+            cuida tu historial.
+          </p>
+        </article>
+        <article class="tarjeta">
+          <div class="icono"><img src="imagenes/reloj.svg" alt="Reloj" /></div>
+          <h3>Evita el pago mínimo</h3>
+          <p>
+            Pagar solo el mínimo alarga la deuda y encarece lo que compraste.
+          </p>
+        </article>
+        <article class="tarjeta">
+          <div class="icono">
+            <img src="imagenes/telefono.svg" alt="Teléfono" />
+          </div>
+          <h3>Activa las alertas</h3>
+          <p>
+            Las notificaciones de consumo te ayudan a detectar movimientos que
+            no reconoces.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div>
+        <h2>¿Dudas sobre qué tarjeta te conviene?</h2>
+        <p>Escríbenos y te orientamos con información clara.</p>
+      </div>
+      <a href="contacto.html" class="boton">Enviar consulta</a>
+    </section>
+    <footer>
+      <div class="footer-contenido">
+        <div class="footer-marca">
+          <h2>FinanRed</h2>
+          <p>Portal informativo de servicios financieros.</p>
+        </div>
+        <div class="footer-enlaces">
+          <h3>Servicios</h3>
+          <a href="bancos.html">Bancos</a>
+          <a href="cambio.html">Casas de Cambio</a>
+          <a href="empenos.html">Casas de Empeño</a>
+          <a href="tarjetas.html">Tarjetas</a>
+          <a href="prestamos.html">Préstamos</a>
+          <a href="seguros.html">Seguros</a>
+          <a href="ahorro.html">Simulador</a>
+        </div>
+        <div class="footer-enlaces">
+          <h3>Información</h3>
+          <a href="blog.html">Blog</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="educacion.html">Aprende</a>
+          <a href="preguntas.html">Preguntas</a>
+          <a href="sucursales.html">Sucursales</a>
+          <a href="nosotros.html">Nosotros</a>
+        </div>
+        <div class="footer-enlaces">
+          <h3>Redes Sociales</h3>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener"
+            >Facebook</a
+          >
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+            >Instagram</a
+          >
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener"
+            >YouTube</a
+          >
+        </div>
+      </div>
+      <div class="footer-final">
+        <p>&copy; 2026 FinanRed Perú - Todos los derechos reservados</p>
+      </div>
+    </footer>
+    <script src="js/menu.js"></script>
+    <script src="js/tarjetas.js"></script>
+  </body>
+</html>

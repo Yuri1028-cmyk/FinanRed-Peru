@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Ahorro | FinanRed Perú</title>
+    <link rel="stylesheet" href="css/ahorro.css">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
+    <header>
+        <div class="logo">
+            <img src="imagenes/bancos2.svg"
+                alt="Banco"
+                class="logo-icono">
+
+           <h1>FinanRed Perú</h1>
+        </div>
+            <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="bancos.html">Bancos</a>
+        <a href="cambio.html">Cambio</a>
+        <a href="empenos.html">Empeños</a>
+        <a href="tarjetas.html">Tarjetas</a>
+        <a href="prestamos.html">Préstamos</a>
+        <a href="seguros.html">Seguros</a>
+        <a href="ahorro.html" class="activo">Simulador</a>
+        <div class="mas">
+            <button type="button" aria-haspopup="true">Más ▾</button>
+            <div class="mas-lista">
+                <a href="sucursales.html">Sucursales</a>
+                <a href="blog.html">Blog</a>
+                <a href="educacion.html">Educación</a>
+                <a href="preguntas.html">Preguntas</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </nav>
+    </header>
+
+    <!-- PRESENTACIÓN -->
+    <section class="hero">
+        <div class="contenedor">
+            <span class="etiqueta">HERRAMIENTAS FINANCIERAS</span>
+            <h2>Simula el crecimiento de tus ahorros</h2>
+            <p>
+                Descubre cuánto podrías ahorrar realizando aportes
+                mensuales y aplicando una tasa de interés estimada.
+            </p>
+        </div>
+    </section>
+
+    <!-- SIMULADOR -->
+    <main class="contenedor">
+        <section class="simulador">
+            <div class="formulario">
+                <h2>Calcula tu ahorro</h2>
+                <p>Ingresa tus datos para realizar una simulación.</p>
+
+                <form id="formAhorro">
+                    <label for="capital">Ahorro inicial (S/)</label>
+                    <input type="number" id="capital"
+                           min="0" step="0.01"
+                           value="500" required>
+
+                    <label for="aporte">Aporte mensual (S/)</label>
+                    <input type="number" id="aporte"
+                           min="0" step="0.01"
+                           value="200" required>
+
+                    <label for="tasa">Tasa de interés anual (%)</label>
+                    <input type="number" id="tasa"
+                           min="0" max="100" step="0.01"
+                           value="4" required>
+
+                    <label for="meses">Plazo en meses</label>
+                    <input type="number" id="meses"
+                           min="1" max="600"
+                           value="12" required>
+
+                    <button type="submit">Calcular ahorro</button>
+                    <button type="reset" class="boton-limpiar">
+                        Restablecer
+                    </button>
+                </form>
+            </div>
+
+            <!-- RESULTADOS -->
+            <div class="resultados">
+                <h2>Resultado de tu simulación</h2>
+                <p class="descripcion">
+                    Proyección aproximada de tu ahorro.
+                </p>
+
+                <div class="resultado-principal">
+                    <span>Saldo final estimado</span>
+                    <h3 id="saldoFinal">S/ 0.00</h3>
+                </div>
+
+                <div class="datos-resultados">
+                    <div class="dato">
+                        <span>Total aportado</span>
+                        <strong id="totalAportado">S/ 0.00</strong>
+                    </div>
+
+                    <div class="dato">
+                        <span>Intereses estimados</span>
+                        <strong id="intereses">S/ 0.00</strong>
+                    </div>
+
+                    <div class="dato">
+                        <span>Plazo</span>
+                        <strong id="plazo">0 meses</strong>
+                    </div>
+                </div>
+
+                <p class="aviso">
+                    Los resultados son referenciales. No representan
+                    una oferta bancaria ni garantizan rentabilidad.
+                </p>
+            </div>
+        </section>
+
+        <!-- EXPLICACIÓN -->
+        <section class="informacion">
+            <h2>¿Cómo funciona el simulador?</h2>
+
+            <div class="tarjetas">
+                <article class="tarjeta">
+                    <span>01</span>
+                    <h3>Ingresa tu capital</h3>
+                    <p>Indica cuánto dinero tienes ahorrado inicialmente.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <span>02</span>
+                    <h3>Define tus aportes</h3>
+                    <p>Selecciona cuánto dinero agregarás cada mes.</p>
+                </article>
+
+                <article class="tarjeta">
+                    <span>03</span>
+                    <h3>Calcula tu resultado</h3>
+                    <p>Observa tu ahorro proyectado y los intereses.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+<footer>
+
+    <div class="footer-contenido">
+
+        <div class="footer-marca">
+
+            <h2>FinanRed</h2>
+
+            <p>
+                Portal informativo de
+                servicios financieros.
+            </p>
+
+        </div>
+
+
+        <div class="footer-enlaces">
+
+            <h3>Servicios</h3>
+            <a href="tarjetas.html">Tarjetas</a>
+            <a href="prestamos.html">Préstamos</a>
+            <a href="seguros.html">Seguros</a>
+
+            <a href="bancos.html">
+                Bancos
+            </a>
+
+            <a href="cambio.html">
+                Casas de Cambio
+            </a>
+
+            <a href="empenos.html">
+                Casas de Empeño
+            </a>
+            
+            <a href="ahorro.html">
+                Simulador
+            </a>
+        </div>
+
+
+        <div class="footer-enlaces">
+
+            <h3>Información</h3>
+            <a href="sucursales.html">Sucursales</a>
+            <a href="nosotros.html">Nosotros</a>
+
+            <a href="blog.html">
+                Blog
+            </a>
+
+            <a href="contacto.html">
+                Contacto
+            </a>                        
+            
+            <a href="educacion.html">
+                Aprende
+            </a>
+            
+            <a href="preguntas.html">
+                Preguntas
+            </a>
+                        
+        </div>
+
+
+        <div class="footer-enlaces">
+
+            <h3>Redes Sociales</h3>
+
+            <a href="https://www.facebook.com/"
+               target="_blank">
+
+                Facebook
+
+            </a>
+
+            <a href="https://www.instagram.com/"
+               target="_blank">
+
+                Instagram
+
+            </a>
+
+            <a href="https://www.youtube.com/"
+               target="_blank">
+
+                YouTube
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-final">
+
+        <p>
+            &copy; 2026 FinanRed Perú -
+            Todos los derechos reservados
+        </p>
+
+    </div>
+
+</footer>
+
+    <script src="js/ahorro.js"></script>
+    <script src="js/menu.js"></script>
+</body>
+</html>

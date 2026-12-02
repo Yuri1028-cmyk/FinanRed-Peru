@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Conoce seguros de vida, salud, vehicular y hogar y cotiza una prima referencial.">
+    <meta name="keywords" content="finanzas, bancos, Perú, FinanRed">
+    <meta name="author" content="FinanRed">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguros | FinanRed Perú</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+<header>
+    <div class="logo">
+        <img src="imagenes/bancos2.svg" alt="Logo de FinanRed" class="logo-icono">
+        <h1>FinanRed Perú</h1>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="bancos.html">Bancos</a>
+        <a href="cambio.html">Cambio</a>
+        <a href="empenos.html">Empeños</a>
+        <a href="tarjetas.html">Tarjetas</a>
+        <a href="prestamos.html">Préstamos</a>
+        <a href="seguros.html" class="activo">Seguros</a>
+        <a href="ahorro.html">Simulador</a>
+        <div class="mas">
+            <button type="button" aria-haspopup="true">Más ▾</button>
+            <div class="mas-lista">
+                <a href="sucursales.html">Sucursales</a>
+                <a href="blog.html">Blog</a>
+                <a href="educacion.html">Educación</a>
+                <a href="preguntas.html">Preguntas</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<section class="hero-pagina">
+    <div class="interior">
+        <div>
+            <span class="etiqueta">SEGUROS</span>
+            <h2>Protege lo que más te importa</h2>
+            <p>Conoce los seguros más comunes, qué cubren y cuánto podría costar una prima mensual referencial.</p>
+        </div>
+        <img src="imagenes/Grafo8.jpg" alt="Escudo y candado que representan un seguro">
+    </div>
+</section>
+
+<main class="contenedor">
+    <div class="titulo-seccion">
+        <span class="subtitulo">NUESTRA GUÍA</span>
+        <h2>Elige el seguro que necesitas</h2>
+        <p>Pulsa en cotizar para abrir una ventana con una estimación rápida.</p>
+    </div>
+    <div class="rejilla" id="listaSeguros"></div>
+</main>
+
+<section class="contenedor sin-padding-superior">
+    <div class="titulo-seccion">
+        <span class="subtitulo">COBERTURAS</span>
+        <h2>Qué suele incluir cada seguro</h2>
+    </div>
+    <div class="tabla-wrap">
+        <table>
+            <caption>Comparación de coberturas</caption>
+            <thead>
+                <tr><th>Cobertura</th><th>Vida</th><th>Salud</th><th>Vehicular</th><th>Hogar</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Fallecimiento o invalidez</td><td>Sí</td><td>No</td><td>No</td><td>No</td></tr>
+                <tr><td>Atención médica</td><td>No</td><td>Sí</td><td>Parcial</td><td>No</td></tr>
+                <tr><td>Robo</td><td>No</td><td>No</td><td>Sí</td><td>Sí</td></tr>
+                <tr><td>Daños por sismo o incendio</td><td>No</td><td>No</td><td>Parcial</td><td>Sí</td></tr>
+                <tr><td>Responsabilidad civil</td><td>No</td><td>No</td><td>Sí</td><td>Parcial</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+<section class="cta">
+    <div>
+        <h2>Lee bien las exclusiones</h2>
+        <p>Antes de contratar, revisa qué no cubre la póliza y cuál es el deducible.</p>
+    </div>
+    <a href="preguntas.html" class="boton">Ver preguntas frecuentes</a>
+</section>
+<footer>
+    <div class="footer-contenido">
+        <div class="footer-marca">
+            <h2>FinanRed</h2>
+            <p>Portal informativo de servicios financieros.</p>
+        </div>
+        <div class="footer-enlaces">
+            <h3>Servicios</h3>
+            <a href="bancos.html">Bancos</a>
+            <a href="cambio.html">Casas de Cambio</a>
+            <a href="empenos.html">Casas de Empeño</a>
+            <a href="tarjetas.html">Tarjetas</a>
+            <a href="prestamos.html">Préstamos</a>
+            <a href="seguros.html">Seguros</a>
+            <a href="ahorro.html">Simulador</a>
+        </div>
+        <div class="footer-enlaces">
+            <h3>Información</h3>
+            <a href="blog.html">Blog</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="educacion.html">Aprende</a>
+            <a href="preguntas.html">Preguntas</a>
+            <a href="sucursales.html">Sucursales</a>
+            <a href="nosotros.html">Nosotros</a>
+        </div>
+        <div class="footer-enlaces">
+            <h3>Redes Sociales</h3>
+            <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+        </div>
+    </div>
+    <div class="footer-final">
+        <p>&copy; 2026 FinanRed Perú - Todos los derechos reservados</p>
+    </div>
+</footer>
+    <script src="js/menu.js"></script>
+    <script src="js/seguros.js"></script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="description"
+      content="Conoce al equipo de FinanRed y las fases del proyecto: inicio, planificación, ejecución, control y cierre."
+    />
+    <meta name="keywords" content="finanzas, bancos, Perú, FinanRed" />
+    <meta name="author" content="FinanRed" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nosotros | FinanRed Perú</title>
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/menu.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img
+          src="imagenes/bancos2.svg"
+          alt="Logo de FinanRed"
+          class="logo-icono"
+        />
+        <h1>FinanRed Perú</h1>
+      </div>
+      <button
+        class="menu-btn"
+        id="menuBtn"
+        type="button"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="bancos.html">Bancos</a>
+        <a href="cambio.html">Cambio</a>
+        <a href="empenos.html">Empeños</a>
+        <a href="tarjetas.html">Tarjetas</a>
+        <a href="prestamos.html">Préstamos</a>
+        <a href="seguros.html">Seguros</a>
+        <a href="ahorro.html">Simulador</a>
+        <div class="mas">
+          <button type="button" aria-haspopup="true">Más ▾</button>
+          <div class="mas-lista">
+            <a href="sucursales.html">Sucursales</a>
+            <a href="blog.html">Blog</a>
+            <a href="educacion.html">Educación</a>
+            <a href="preguntas.html">Preguntas</a>
+            <a href="nosotros.html" class="activo">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero-pagina">
+      <div class="interior">
+        <div>
+          <span class="etiqueta">QUIÉNES SOMOS</span>
+          <h2>Información financiera clara para todos</h2>
+          <p>
+            FinanRed nació para ayudar a las personas a comparar servicios
+            financieros y tomar decisiones más informadas.
+          </p>
+        </div>
+        <img
+          src="imagenes/Grafo7.jpg"
+          alt="Análisis y planificación del proyecto"
+        />
+      </div>
+    </section>
+
+    <main class="contenedor">
+      <div class="rejilla">
+        <article class="tarjeta">
+          <h3>Misión</h3>
+          <p>
+            Brindar información financiera clara, comparable y accesible para el
+            público peruano.
+          </p>
+        </article>
+        <article class="tarjeta">
+          <h3>Visión</h3>
+          <p>
+            Ser el portal de referencia para decidir mejor sobre bancos,
+            créditos, ahorro y seguros.
+          </p>
+        </article>
+        <article class="tarjeta">
+          <h3>Valores</h3>
+          <p>
+            Transparencia, educación financiera, seguridad de la información y
+            mejora continua.
+          </p>
+        </article>
+      </div>
+    </main>
+
+    <section class="contenedor sin-padding-superior">
+      <div class="titulo-seccion">
+        <span class="subtitulo">GESTIÓN DEL PROYECTO</span>
+        <h2>Así construimos FinanRed</h2>
+        <p>Selecciona una fase para ver qué se hizo en cada etapa.</p>
+      </div>
+      <div class="panel">
+        <div class="acciones" id="fases" role="tablist"></div>
+        <div id="detalleFase" class="detalle-fase" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="contenedor sin-padding-superior">
+      <div class="titulo-seccion">
+        <span class="subtitulo">EN NÚMEROS</span>
+        <h2>Lo que ofrece el portal</h2>
+      </div>
+      <div class="resultados" id="cifras">
+        <div class="dato principal">
+          <span>Páginas web</span><strong data-meta="14">0</strong>
+        </div>
+        <div class="dato">
+          <span>Herramientas interactivas</span><strong data-meta="4">0</strong>
+        </div>
+        <div class="dato">
+          <span>Servicios explicados</span><strong data-meta="9">0</strong>
+        </div>
+        <div class="dato">
+          <span>Formularios</span><strong data-meta="2">0</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="contenedor sin-padding-superior">
+      <div class="titulo-seccion">
+        <span class="subtitulo">EQUIPO</span>
+        <h2>Integrantes del grupo</h2>
+      </div>
+      <div class="rejilla">
+        <article class="tarjeta">
+    <h3>Yuri Jordy Quispe Laura</h3>
+    <p>Integrante del equipo FinanRed.</p>
+</article>
+
+<article class="tarjeta">
+    <h3>Luis Angel Soncco Santander</h3>
+    <p>Integrante del equipo FinanRed.</p>
+</article>
+      </div>
+    </section>
+    <section class="contenedor">
+      <div class="titulo-seccion">
+        <span class="subtitulo">SISTEMA</span>
+        <h2>Información de navegación</h2>
+      </div>
+
+      <div class="rejilla">
+        <article class="tarjeta">
+          <h3>Idioma del navegador</h3>
+          <p id="idiomaNavegador"></p>
+        </article>
+
+        <article class="tarjeta">
+          <h3>Estado de conexión</h3>
+          <p id="estadoConexion"></p>
+        </article>
+
+        <article class="tarjeta">
+          <h3>Protocolo de acceso</h3>
+          <p id="protocoloWeb"></p>
+        </article>
+      </div>
+    </section>
+    <section class="cta">
+      <div>
+        <h2>¿Quieres saber más?</h2>
+        <p>Escríbenos y conversemos.</p>
+      </div>
+      <a href="contacto.html" class="boton">Contactar</a>
+    </section>
+    <footer>
+      <div class="footer-contenido">
+        <div class="footer-marca">
+          <h2>FinanRed</h2>
+          <p>Portal informativo de servicios financieros.</p>
+        </div>
+        <div class="footer-enlaces">
+          <h3>Servicios</h3>
+          <a href="bancos.html">Bancos</a>
+          <a href="cambio.html">Casas de Cambio</a>
+          <a href="empenos.html">Casas de Empeño</a>
+          <a href="tarjetas.html">Tarjetas</a>
+          <a href="prestamos.html">Préstamos</a>
+          <a href="seguros.html">Seguros</a>
+          <a href="ahorro.html">Simulador</a>
+        </div>
+        <div class="footer-enlaces">
+          <h3>Información</h3>
+          <a href="blog.html">Blog</a>
+          <a href="contacto.html">Contacto</a>
+          <a href="educacion.html">Aprende</a>
+          <a href="preguntas.html">Preguntas</a>
+          <a href="sucursales.html">Sucursales</a>
+          <a href="nosotros.html">Nosotros</a>
+        </div>
+        <div class="footer-enlaces">
+          <h3>Redes Sociales</h3>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener"
+            >Facebook</a
+          >
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+            >Instagram</a
+          >
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener"
+            >YouTube</a
+          >
+        </div>
+      </div>
+      <div class="footer-final">
+        <p>&copy; 2026 FinanRed Perú - Todos los derechos reservados</p>
+      </div>
+    </footer>
+    <script src="js/menu.js"></script>
+    <script src="js/nosotros.js"></script>
+  </body>
+</html>

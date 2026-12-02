@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto - FinanRed</title>
+
+    <link rel="stylesheet"
+          href="css/contacto.css">
+    <link rel="stylesheet" href="css/menu.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <div class="logo">
+        <img src="imagenes/bancos2.svg"
+         alt="Banco"
+         class="logo-icono">
+        <h1>FinanRed Perú</h1>
+
+    </div>
+
+
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="bancos.html">Bancos</a>
+        <a href="cambio.html">Cambio</a>
+        <a href="empenos.html">Empeños</a>
+        <a href="tarjetas.html">Tarjetas</a>
+        <a href="prestamos.html">Préstamos</a>
+        <a href="seguros.html">Seguros</a>
+        <a href="ahorro.html">Simulador</a>
+        <div class="mas">
+            <button type="button" aria-haspopup="true">Más ▾</button>
+            <div class="mas-lista">
+                <a href="sucursales.html">Sucursales</a>
+                <a href="blog.html">Blog</a>
+                <a href="educacion.html">Educación</a>
+                <a href="preguntas.html">Preguntas</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html" class="activo">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+</header>
+
+
+<section class="contacto-hero">
+
+    <div class="contacto-hero-contenido">
+
+        <p class="contacto-etiqueta">
+            CONTACTO
+        </p>
+
+        <h2>
+            ¿Necesitas orientación?
+        </h2>
+
+        <p>
+            Envíanos tu consulta mediante nuestro
+            formulario y conoce más sobre los
+            servicios presentados en FinanRed.
+        </p>
+
+        <a href="#formulario"
+           class="boton-contacto">
+
+            Enviar consulta
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="titulo-pagina">
+
+    <p>ESTAMOS PARA AYUDARTE</p>
+
+    <h2>
+        Contáctanos
+    </h2>
+
+    <span>
+        Completa el formulario con tus datos
+        y cuéntanos qué necesitas.
+    </span>
+
+</section>
+
+
+<main class="contacto-layout">
+
+
+<section class="formulario-contenedor"
+         id="formulario">
+
+    <p class="seccion-etiqueta">
+        FORMULARIO
+    </p>
+
+    <h2>
+        Envíanos un mensaje
+    </h2>
+
+    <p class="formulario-descripcion">
+        Completa los siguientes campos para
+        registrar tu consulta.
+    </p>
+
+
+    <form>
+
+
+        <div class="campo">
+
+            <label for="nombre">
+                Nombre completo
+            </label>
+
+            <input type="text"
+                   id="nombre"
+                   name="nombre"
+                   placeholder="Ingresa tu nombre"
+                   required>
+
+        </div>
+
+
+        <div class="fila-formulario">
+
+
+            <div class="campo">
+
+                <label for="dni">
+                    DNI
+                </label>
+
+                <input type="text"
+                       id="dni"
+                       name="dni"
+                       maxlength="8"
+                       placeholder="12345678">
+
+            </div>
+
+
+            <div class="campo">
+
+                <label for="telefono">
+                    Teléfono
+                </label>
+
+                <input type="tel"
+                       id="telefono"
+                       name="telefono"
+                       placeholder="999 999 999">
+
+            </div>
+
+
+        </div>
+
+
+        <div class="campo">
+
+            <label for="correo">
+                Correo electrónico
+            </label>
+
+            <input type="email"
+                   id="correo"
+                   name="correo"
+                   placeholder="correo@ejemplo.com"
+                   required>
+
+        </div>
+
+
+        <div class="campo">
+
+            <label for="servicio">
+                Servicio de interés
+            </label>
+
+            <select id="servicio"
+                    name="servicio">
+
+                <option value="">
+                    Selecciona un servicio
+                </option>
+
+                <option value="bancos">
+                    Bancos
+                </option>
+
+                <option value="cambio">
+                    Casa de cambio
+                </option>
+
+                <option value="empenos">
+                    Casa de empeño
+                </option>
+
+                <option value="creditos">
+                    Créditos
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <div class="campo">
+
+            <label>
+                Tipo de consulta
+            </label>
+
+
+            <div class="radio-grupo">
+
+
+                <label class="radio-opcion">
+
+                    <input type="radio"
+                           name="tipo"
+                           value="consulta"
+                           checked>
+
+                    Consulta
+
+                </label>
+
+
+                <label class="radio-opcion">
+
+                    <input type="radio"
+                           name="tipo"
+                           value="reclamo">
+
+                    Reclamo
+
+                </label>
+
+
+            </div>
+
+        </div>
+
+
+        <div class="campo">
+
+            <label for="mensaje">
+                Mensaje
+            </label>
+
+            <textarea id="mensaje"
+                      name="mensaje"
+                      rows="6"
+                      placeholder="Escribe aquí tu consulta..."
+                      required></textarea>
+
+        </div>
+
+
+        <label class="check">
+
+            <input type="checkbox"
+                   required>
+
+            <span>
+                Acepto el tratamiento de mis datos
+                para registrar esta consulta.
+            </span>
+
+        </label>
+
+
+        <button type="submit">
+
+            Enviar formulario
+
+        </button>
+
+
+    </form>
+
+</section>
+
+
+<aside class="informacion-contacto">
+
+
+    <div class="contacto-tarjeta">
+
+        <p class="seccion-etiqueta">
+            INFORMACIÓN
+        </p>
+
+        <h2>
+            Datos de contacto
+        </h2>
+
+
+        <div class="dato">
+
+            <span><img src="imagenes/ubicacion.svg"
+                alt="ubicacion"
+                class="ico-contacto">️
+            </span>
+
+            <div>
+
+                <h3>Ubicación</h3>
+
+                <p>
+                    Arequipa - Perú
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="dato">
+
+            <span>
+                <img src="imagenes/contacto.svg"
+                alt="telefono"
+                class="ico-contacto">️
+            </span>
+
+            <div>
+
+                <h3>Teléfono</h3>
+
+                <p>
+                    999 999 999
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="dato">
+
+            <span>
+                <img src="imagenes/noti.svg"
+                alt="correo"
+                class="ico-email">️
+            </span>
+
+            <div>
+
+                <h3>Correo</h3>
+
+                <p>
+                    contacto@finanred.com
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="dato">
+
+            <span>
+                <img src="imagenes/calendario.svg"
+                alt="horario"
+                class="ico-contacto">️
+            </span>
+
+            <div>
+
+                <h3>Horario</h3>
+
+                <p>
+                    Lunes a viernes<br>
+                    9:00 a. m. - 6:00 p. m.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="aviso">
+
+        <div class="aviso-icono">
+            !
+        </div>
+
+        <div>
+
+            <h3>
+                Importante
+            </h3>
+
+            <p>
+                FinanRed es un sitio informativo
+                académico y no solicita claves,
+                contraseñas ni datos bancarios.
+            </p>
+
+        </div>
+
+    </div>
+
+
+</aside>
+
+
+</main>
+
+
+<section class="ubicacion">
+
+    <div class="ubicacion-titulo">
+
+        <p class="seccion-etiqueta">
+            UBICACIÓN
+        </p>
+
+        <h2>
+            Encuéntranos en Arequipa
+        </h2>
+
+        <p>
+            Visualiza nuestra ubicación referencial
+            mediante Google Maps.
+        </p>
+
+    </div>
+
+
+    <div class="mapa">
+
+        <iframe
+            src="https://www.google.com/maps?q=Arequipa,Peru&output=embed"
+            width="100%"
+            height="400"
+            class="mapa-contacto"
+            loading="lazy">
+
+        </iframe>
+
+    </div>
+
+</section>
+
+
+<footer>
+
+        <div class="footer-contenido">
+
+            <div class="footer-marca">
+
+                <h2>FinanRed</h2>
+
+                <p>
+                    Portal informativo de
+                    servicios financieros.
+                </p>
+
+            </div>
+
+
+            <div class="footer-enlaces">
+
+                <h3>Servicios</h3>
+            <a href="tarjetas.html">Tarjetas</a>
+            <a href="prestamos.html">Préstamos</a>
+            <a href="seguros.html">Seguros</a>
+
+                <a href="bancos.html">
+                    Bancos
+                </a>
+
+                <a href="cambio.html">
+                    Casas de Cambio
+                </a>
+
+                <a href="empenos.html">
+                    Casas de Empeño
+                </a>
+
+                <a href="ahorro.html">
+                    Simulador
+                </a>
+            </div>
+
+
+            <div class="footer-enlaces">
+
+                <h3>Información</h3>
+            <a href="sucursales.html">Sucursales</a>
+            <a href="nosotros.html">Nosotros</a>
+
+                <a href="blog.html">
+                    Blog
+                </a>
+
+                <a href="contacto.html">
+                    Contacto
+                </a>                        
+
+                <a href="educacion.html">
+                    Aprende
+                </a>
+
+                <a href="preguntas.html">
+                    Preguntas
+                </a>
+
+            </div>
+
+
+            <div class="footer-enlaces">
+
+                <h3>Redes Sociales</h3>
+
+                <a href="https://www.facebook.com/"
+                   target="_blank">
+
+                    Facebook
+
+                </a>
+
+                <a href="https://www.instagram.com/"
+                   target="_blank">
+
+                    Instagram
+
+                </a>
+
+                <a href="https://www.youtube.com/"
+                   target="_blank">
+
+                    YouTube
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-final">
+
+            <p>
+                &copy; 2026 FinanRed Perú -
+                Todos los derechos reservados
+            </p>
+
+        </div>
+
+</footer>
+
+
+<script src="js/menu.js"></script>
+<script src="js/contacto.js"></script>
+</body>
+
+</html>
