@@ -762,3 +762,31 @@ footer {
     flex: 1;
   }
 }
+/* Cronograma completo de préstamos */
+
+.cronograma-scroll {
+    max-height: 450px;
+    overflow: auto;
+}
+
+.cronograma-scroll thead th {
+    position: sticky;
+    top: 0;
+    background: #062a45;
+    color: white;
+    z-index: 2;
+}
+
+/* Tipografía externa local - FinanRed */
+
+@font-face {
+    font-family: "Roboto";
+    src: url("../fonts/Roboto.ttf") format("truetype");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+body, input, select, textarea, button {
+    font-family: "Roboto", Arial, sans-serif;
+}
