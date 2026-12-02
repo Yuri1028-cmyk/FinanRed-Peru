@@ -4,7 +4,7 @@
 
 const SEGURO_MENSUAL = 0.0005;      // 0.05 % mensual sobre el saldo
 const LIMITE_ENDEUDAMIENTO = 0.40;  // la cuota no debería pasar del 40 % del ingreso
-const MESES_VISIBLES = 12;
+
 
 const soles = new Intl.NumberFormat("es-PE", { style: "currency", currency: "PEN" });
 
@@ -75,7 +75,7 @@ function calcular() {
     let totalPagado = 0;
     let mes = 1;
 
-    // Se recorre todo el plazo con while y se dibujan solo los primeros meses
+    // Se recorre todo el plazo y se muestran todas las cuotas mensuales
     while (mes <= d.plazo) {
         const interes = saldo * i;
         const seguro = d.seguro ? saldo * SEGURO_MENSUAL : 0;
@@ -84,17 +84,25 @@ function calcular() {
         saldo = Math.max(saldo - capital, 0);
         totalPagado += cuota;
 
-        if (mes <= MESES_VISIBLES) {
-            const fila = tbody.insertRow();
-            const valores = [mes, soles.format(cuota), soles.format(interes + seguro),
-                             soles.format(capital), soles.format(saldo)];
-            valores.forEach(function (v, k) {
-                const celda = fila.insertCell();
-                celda.textContent = v;
-                if (k > 0) celda.className = "num";
-            });
-        }
+        
+        const fila = tbody.insertRow();
+
+        const valores = [
+            mes,
+            soles.format(cuota),
+            soles.format(interes + seguro),
+            soles.format(capital),
+            soles.format(saldo)
+        ];
+
+        valores.forEach(function (v, k) {
+            const celda = fila.insertCell();
+            celda.textContent = v;
+            if (k > 0) celda.className = "num";
+        });
+
         mes++;
+  
     }
 
     ultimaCuota = d.seguro ? totalPagado / d.plazo : cuotaBase;
